@@ -35,7 +35,7 @@ var listaServicos = [
 //   link   = endereço do projeto no ar. Ex.: "https://casaverde.com.br". Vazio = o botão "Ver projeto" não aparece.
 var listaProjetos = [
   { imagem: "imagem-lima",    titulo: "Império Barber",     tipo: "Site", descricao: "Um site para apresentar uma barbearia e facilitar o agendamento de clientes.", foto: "imagens/imperio.png", link: "https://euandersonalves.github.io/Imperio-Barber/", tecnologias: ["HTML", "CSS", "JavaScript"] },
-   { imagem: "imagem-lilas",   titulo: "Deu Pizza",       tipo: "Site",   descricao: "Um site para despertar o apetite, mostrar os sabores e tornar o pedido de pizzas uma experiência simples e rápida.",      foto: "imagens/deu-pizza.jpg", link: "https://euandersonalves.github.io/Deu-Pizza/", tecnologias: ["HTML", "CSS", "JavaScript"] },
+   { imagem: "imagem-lilas",   titulo: "Site Dentista",       tipo: "Site",   descricao: "Cuido de cada sorriso com muito carinho, paciência e conversa, para que a ida ao dentista seja um momento tranquilo e feliz!",      foto: "imagens/dentista.png", link: "https://euandersonalves.github.io/Dra.LigiaBarbosa/", tecnologias: ["HTML", "CSS", "JavaScript"] },
   //{ imagem: "imagem-azul",    titulo: "Clínica Aurora", tipo: "Agendamento",  descricao: "Agendamento online com confirmação por WhatsApp.",              foto: "", link: "#", tecnologias: ["Next.js", "Node.js"] },
   //{ imagem: "imagem-laranja", titulo: "Rede Maré",      tipo: "Painel",       descricao: "Painel com as vendas de todas as lojas em tempo real.",         foto: "", link: "#", tecnologias: ["React", "PostgreSQL"] }
 ];
