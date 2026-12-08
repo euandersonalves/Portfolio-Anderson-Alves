@@ -34,10 +34,10 @@ var listaServicos = [
 //   foto   = imagem do projeto. Ex.: "imagens/casa-verde.png" (coloque o arquivo na pasta "imagens"). Vazio = sem foto.
 //   link   = endereço do projeto no ar. Ex.: "https://casaverde.com.br". Vazio = o botão "Ver projeto" não aparece.
 var listaProjetos = [
-  { imagem: "imagem-lima",    titulo: "Império Barber",     tipo: "Site", descricao: "Um site para apresentar uma barbearia e facilitar o agendamento de clientes.", foto: "imagens/imperio.png", link: "https://euandersonalves.github.io/Imperio-Barber/", tecnologias: ["HTML", "CSS", "JavaScript"] },
-   { imagem: "imagem-lilas",   titulo: "Site Dentista",       tipo: "Site",   descricao: "Cuido de cada sorriso com muito carinho, paciência e conversa, para que a ida ao dentista seja um momento tranquilo e feliz!",      foto: "imagens/dentista.png", link: "https://euandersonalves.github.io/Dra.LigiaBarbosa/", tecnologias: ["HTML", "CSS", "JavaScript"] },
-  //{ imagem: "imagem-azul",    titulo: "Clínica Aurora", tipo: "Agendamento",  descricao: "Agendamento online com confirmação por WhatsApp.",              foto: "", link: "#", tecnologias: ["Next.js", "Node.js"] },
-  //{ imagem: "imagem-laranja", titulo: "Rede Maré",      tipo: "Painel",       descricao: "Painel com as vendas de todas as lojas em tempo real.",         foto: "", link: "#", tecnologias: ["React", "PostgreSQL"] }
+  { imagem: "imagem-lima",    titulo: "Império",     tipo: "Site", descricao: "Um site para uma barbearia facilitar o agendamento de clientes.", foto: "imagens/imperio.png", link: "https://euandersonalves.github.io/Imperio-Barber/", tecnologias: ["HTML", "CSS", "JavaScript"] },
+   { imagem: "imagem-lilas",   titulo: "Site Dentista",       tipo: "Site",   descricao: "Cuido de cada sorriso com muito carinho.",      foto: "imagens/dentista.png", link: "https://euandersonalves.github.io/Dra.LigiaBarbosa/", tecnologias: ["HTML", "CSS", "JavaScript"] },
+  { imagem: "imagem-azul",    titulo: "Personal", tipo: "Agendamento",  descricao: "Um site para um personal trainer.",              foto: "imagens/pe.png", link: "https://euandersonalves.github.io/personaltrainer/", tecnologias: ["HTML", "CSS", "JavaScript"] },
+  { imagem: "imagem-laranja", titulo: "deu-pizza",      tipo: "Painel",       descricao: "Um site para uma pizzaria.",         foto: "imagens/deu-pizza.png", link: "https://euandersonalves.github.io/Deu-Pizza/", tecnologias: ["HTML", "CSS", "JavaScript"] }
 ];
 
 // DEPOIMENTOS — foto: coloque o caminho/imagem do cliente (se vazio, aparecem as iniciais)
